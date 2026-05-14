@@ -8,7 +8,7 @@ EthoCal is an Android nutrition and lifestyle tracker built to make daily food l
 
 Demo video: coming soon
 
-Screenshots: coming soon
+The screenshots below use product screens only. Profile and account screenshots with personal health or account data are intentionally excluded from this public showcase.
 
 Suggested demo flow:
 
@@ -100,16 +100,32 @@ flowchart LR
 
 ## Key Screens
 
-Screenshots will be added under `assets/screenshots/`.
-
-Planned screenshots:
-
-- Dashboard
-- Add food
-- Barcode scanner
-- Quick text/voice logging
-- Insights/history
-- Profile and privacy
+<table>
+  <tr>
+    <td><img src="assets/screenshots/01-dashboard-status.jpeg" alt="Dashboard status screen" width="220" /></td>
+    <td><img src="assets/screenshots/02-dashboard-meals.jpeg" alt="Dashboard meals screen" width="220" /></td>
+    <td><img src="assets/screenshots/03-add-smart-log.jpeg" alt="Smart food logging screen" width="220" /></td>
+    <td><img src="assets/screenshots/04-add-food-search.jpeg" alt="Food search screen" width="220" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Dashboard Status</strong></td>
+    <td align="center"><strong>Meal Overview</strong></td>
+    <td align="center"><strong>Text Logging</strong></td>
+    <td align="center"><strong>Food Search</strong></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/05-ethoscore-detail.jpeg" alt="EthoScore detail modal" width="220" /></td>
+    <td><img src="assets/screenshots/06-insights-weekly.jpeg" alt="Weekly insights screen" width="220" /></td>
+    <td><img src="assets/screenshots/07-insights-ethoscore.jpeg" alt="Weekly EthoScore chart" width="220" /></td>
+    <td><img src="assets/screenshots/08-about.jpeg" alt="About and legal screen" width="220" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>EthoScore Detail</strong></td>
+    <td align="center"><strong>Weekly Insights</strong></td>
+    <td align="center"><strong>EthoScore Trends</strong></td>
+    <td align="center"><strong>About & Legal</strong></td>
+  </tr>
+</table>
 
 ## Security And Privacy
 
